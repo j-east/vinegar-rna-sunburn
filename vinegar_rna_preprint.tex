@@ -1,0 +1,245 @@
+\documentclass[12pt,letterpaper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}           % Times Roman font
+\usepackage[margin=1.25in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{orcidlink}
+
+% Hyperlink styling
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue!60!black,
+    pdftitle={Acetic Acid as a Topical RNA Denaturant: A Proposed Mechanism for Vinegar's Efficacy in Attenuating the UV-Induced Inflammatory Response},
+    pdfauthor={John Evans},
+    pdfsubject={RNA denaturation, sunburn, acetic acid, ribotoxic stress response},
+    pdfkeywords={acetic acid, RNA denaturation, sunburn, ultraviolet radiation, ribotoxic stress response, ZAK-alpha, TLR3, DAMP, vinegar}
+}
+
+% Section formatting
+\titleformat{\section}{\normalfont\bfseries\fontsize{12}{14}\selectfont}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\bfseries\itshape\fontsize{11}{13}\selectfont}{\thesubsection}{0.5em}{}
+
+% Paragraph formatting
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0.4em}
+
+% Line spacing
+\onehalfspacing
+
+\begin{document}
+
+% Preprint notice
+\begin{center}
+{\small\itshape\color{gray} PREPRINT (Not peer reviewed)}
+\end{center}
+
+\vspace{0.5em}
+
+% Title
+\begin{center}
+{\Large\bfseries Acetic Acid as a Topical RNA Denaturant: A Proposed Mechanism for Vinegar's Efficacy in Attenuating the UV-Induced Inflammatory Response}
+\end{center}
+
+\vspace{1em}
+
+% Author block
+\begin{center}
+{\large John Evans} \\[0.3em]
+{\small\itshape\color{darkgray} Independent Researcher} \\[0.2em]
+{\small\itshape\color{darkgray} Corresponding author: \href{mailto:jakepevans@gmail.com}{jakepevans@gmail.com}} \\[0.2em]
+{\small\itshape\color{darkgray} ORCID: \href{https://orcid.org/0009-0007-2567-9362}{0009-0007-2567-9362}} \\[0.3em]
+{\small\color{gray} February 2026}
+\end{center}
+
+\vspace{0.5em}
+\begin{center}\rule{0.6\textwidth}{0.4pt}\end{center}
+\vspace{0.5em}
+
+% Prefatory note
+\begin{quote}
+\small\itshape\color{darkgray}
+A note to the reader: Vinegar is cheap, widely available, and has been used as a folk remedy for sunburn for generations. The mechanism proposed here is new, but the remedy is ancient. If this hypothesis is correct, it means that effective relief from one of the most common forms of human suffering has been sitting in kitchen cabinets worldwide, and we simply lacked the molecular framework to explain why it works. This paper is published as a preprint in the interest of making the hypothesis available for testing and discussion as quickly as possible. People should not have to suffer needlessly while we wait for formal validation of what many already know from experience.
+\end{quote}
+
+\begin{center}\rule{0.6\textwidth}{0.4pt}\end{center}
+\vspace{0.3em}
+
+% Abstract
+\begin{center}
+{\bfseries Abstract}
+\end{center}
+
+\begin{quote}
+\small
+Vinegar has been used as a folk remedy for sunburn for centuries, yet its mechanism of action remains poorly characterized in the dermatological literature. Existing explanations invoke pH modulation and nonspecific anti-inflammatory properties, neither of which adequately accounts for the rapid onset of relief reported by users. Recent work by Vind et al.\ (2024) has demonstrated that the acute sunburn response is driven primarily by RNA damage rather than DNA damage, mediated through the ribotoxic stress response (RSR) via ZAK-alpha activation. Separately, earlier work by Bernard et al.\ (2012) established that UV-damaged noncoding RNA acts as a damage-associated molecular pattern (DAMP), triggering innate immune signaling through TLR3. Independent of these findings, acetic acid has been shown to be a potent RNA denaturant, capable of cleaving intramolecular hydrogen bonds in RNA more effectively than formaldehyde or urea (Sumitomo et al., 2009). This paper proposes that topical application of dilute acetic acid attenuates the UV-induced inflammatory response by denaturing damaged RNA at the site of injury, thereby disrupting the molecular signals that initiate the inflammatory cascade. This mechanism, if validated, would reframe vinegar not as a symptomatic palliative but as a direct intervention in the signaling pathway responsible for sunburn inflammation. A straightforward experimental protocol for validation is proposed.
+\end{quote}
+
+\noindent{\small\itshape\textbf{Keywords:} acetic acid, RNA denaturation, sunburn, ultraviolet radiation, ribotoxic stress response, ZAK-alpha, TLR3, damage-associated molecular patterns, vinegar, inflammatory cascade}
+
+\vspace{1em}
+
+% ============================================================
+\section{Introduction}
+
+Sunburn is among the most common forms of tissue injury experienced by humans worldwide. Despite this prevalence, the molecular mechanisms underlying the acute inflammatory response to ultraviolet (UV) radiation have only recently been clarified. For decades, the standard account attributed sunburn symptoms (erythema, edema, pain, and eventual desquamation) primarily to UV-induced DNA damage and the resulting activation of the DNA damage response (DDR). While DNA damage remains critically important for long-term consequences including carcinogenesis, a landmark study published in \textit{Molecular Cell} in late 2024 has fundamentally revised our understanding of the acute response.
+
+Vind et al.\ (2024) demonstrated that the immediate inflammatory and cell death responses to UV irradiation in skin are driven not by DNA damage but by damage to messenger RNA (mRNA). UV-damaged mRNA causes ribosome stalling and collision, which activates the kinase ZAK-alpha (MAP3K20), initiating the ribotoxic stress response (RSR). Downstream, this triggers p38-dependent pyroptotic cell death and JNK-dependent apoptosis in keratinocytes, along with secretion of inflammatory cytokines and chemokines. In ZAK-knockout mice, these inflammatory and cell death responses were absent, confirming ZAK-alpha's central role. The researchers described this as a paradigm shift requiring revision of existing textbooks.
+
+This finding builds upon earlier work by Bernard et al.\ (2012), who demonstrated that UV-damaged noncoding RNA (specifically U1 RNA released from necrotic keratinocytes) acts as a damage-associated molecular pattern (DAMP), activating Toll-like receptor 3 (TLR3) and its adaptor TRIF, leading to TNF-alpha and IL-6 production. Together, these studies establish that RNA damage is both the proximal cause of acute sunburn inflammation (via the RSR) and a key intercellular danger signal (via DAMP/TLR3 recognition).
+
+In parallel, and entirely independently, dilute vinegar has been used as a folk remedy for sunburn across cultures and centuries. Anecdotal reports consistently describe rapid relief from pain and reduction in erythema following topical application. The dermatological literature, however, has offered only unsatisfying explanations for this efficacy: pH-mediated soothing, vague ``anti-inflammatory properties,'' or astringent effects. None of these explanations account for the reported speed of relief or the specificity of acetic acid's action relative to other acids at comparable pH.
+
+This paper proposes a novel mechanistic link between these two bodies of knowledge.
+
+% ============================================================
+\section{The Hypothesis}
+
+The central hypothesis is as follows: topical application of dilute acetic acid (vinegar) attenuates the acute UV-induced inflammatory response by denaturing damaged RNA at the site of injury, thereby disrupting the molecular signals that drive both the ribotoxic stress response and DAMP-mediated innate immune activation.
+
+This hypothesis rests on three independently established findings that, to the author's knowledge, have not previously been connected:
+
+\subsection{RNA Damage Drives the Acute Sunburn Response}
+
+Vind et al.\ (2024) demonstrated in both mouse models and human keratinocytes that UVB-induced mRNA damage activates the ribotoxic stress response through ZAK-alpha. This kinase detects ribosome collisions caused by damaged mRNA templates and activates downstream MAP kinase cascades (p38, JNK), resulting in inflammatory cytokine secretion, pyroptotic and apoptotic cell death, immune cell recruitment, and epidermal thickening. Critically, this response was faster and more acute than DDR-mediated responses, explaining why sunburn symptoms manifest rapidly after exposure.
+
+\subsection{Damaged RNA Acts as a Danger Signal}
+
+Bernard et al.\ (2012) established that UVB-damaged self-noncoding RNA (U1 RNA) released from necrotic cells functions as a DAMP, detected by TLR3. This recognition triggers TNF-alpha and IL-6 production in neighboring, non-irradiated cells, amplifying the inflammatory response beyond the initially damaged tissue. TLR3-deficient mice showed significantly reduced TNF-alpha upregulation in the skin following UVB exposure. Additional UV-induced RNA modifications, including 8-oxo-7,8-dihydroguanosine (8-oxoG), have been identified as DAMPs activating the cGAS-STING pathway, further broadening the scope of RNA-mediated immune activation following UV injury.
+
+\subsection{Acetic Acid Is a Potent RNA Denaturant}
+
+Sumitomo et al.\ (2009) demonstrated that acetic acid is a strong denaturant for RNA, capable of cleaving intramolecular hydrogen bonds that maintain RNA secondary and tertiary structure. At a concentration of 2.0~M, acetic acid exhibited greater denaturing ability than either 2.5~M formaldehyde or 7.0~M urea, as measured by DNA melting temperature depression. Household vinegar typically contains 5\% acetic acid by volume, corresponding to approximately 0.87~M. While this is below the 2.0~M concentration used in the Sumitomo study, partial denaturation at lower concentrations is consistent with the dose-dependent nature of acid-mediated hydrogen bond disruption, and topical application delivers the acid directly to the site of RNA damage in superficial keratinocytes without the dilution effects inherent in systemic delivery.
+
+% ============================================================
+\section{Proposed Mechanism of Action}
+
+The proposed mechanism integrates the three findings above into a coherent model of vinegar's action on sunburned skin:
+
+\textbf{Step 1: UV irradiation damages mRNA in epidermal keratinocytes.} UVB radiation induces direct photochemical modifications to mRNA, including pyrimidine dimers, cross-links, and oxidative lesions. These modifications cause ribosome stalling during translation.
+
+\textbf{Step 2: Damaged mRNA triggers the ribotoxic stress response.} Ribosome collisions on damaged mRNA templates activate ZAK-alpha, which phosphorylates downstream MAP2 kinases, leading to p38 and JNK activation. This produces inflammatory cytokine secretion (IL-1$\beta$, TNF-$\alpha$, IL-6) and programmed cell death (pyroptosis via gasdermin pores in humans, apoptosis via JNK).
+
+\textbf{Step 3: Damaged RNA released from dying cells acts as a DAMP.} UV-modified noncoding RNA (U1 RNA and others) and oxidized guanosine derivatives are released from necrotic keratinocytes. These are detected by TLR3 (and potentially cGAS) on neighboring cells, amplifying the inflammatory response through a feed-forward loop.
+
+\textbf{Step 4: Topical acetic acid denatures damaged RNA.} When dilute acetic acid is applied to sunburned skin, it penetrates the compromised epidermal barrier (which is more permeable due to UV-induced damage) and contacts damaged RNA in and around injured keratinocytes. The acid cleaves intramolecular hydrogen bonds, disrupting the secondary structures that are necessary for recognition by both the ribosomal surveillance machinery (ZAK-alpha detects ribosome collisions, which require an intact mRNA template being actively translated) and innate immune receptors (TLR3 recognizes structured, double-stranded RNA motifs).
+
+\textbf{Step 5: Signal disruption attenuates the inflammatory cascade.} By denaturing the RNA molecules that serve as both the intracellular trigger (RSR) and the extracellular danger signal (DAMP), acetic acid interrupts the inflammatory cascade at its origin rather than suppressing downstream symptoms. This accounts for the rapid onset of relief reported by users, as the intervention targets the cause rather than the consequence of inflammation.
+
+% ============================================================
+\section{Why pH Alone Does Not Explain Vinegar's Efficacy}
+
+The prevailing informal explanation for vinegar's effect on sunburn attributes it to pH modulation or generic acid-mediated effects. This explanation is insufficient for several reasons.
+
+First, if the mechanism were purely pH-dependent, any acid of comparable strength should produce equivalent results. Citric acid (present in lemon juice at comparable concentrations and similar pH values) does not produce the same rapid relief anecdotally reported for vinegar. This discrepancy suggests that the specific chemistry of acetic acid, rather than its proton-donating capacity alone, is responsible for the observed effect.
+
+Second, the denaturing capacity of carboxylic acids on RNA is not a simple function of pH. Sumitomo et al.\ (2009) specifically identified carboxylic acids as a class of strong RNA denaturants, with acetic acid showing superior denaturing ability relative to other denaturants at equivalent or even higher concentrations. The mechanism involves direct interaction with RNA hydrogen bonds, not merely protonation of phosphodiester groups.
+
+Third, the rapid onset of relief is inconsistent with pH-mediated anti-inflammatory effects, which would require modulation of enzymatic activity or receptor affinity (processes that operate on timescales of minutes to hours). Direct chemical denaturation of signal molecules, by contrast, is essentially instantaneous upon contact.
+
+% ============================================================
+\section{Proposed Experimental Validation}
+
+The hypothesis presented here is readily testable through a series of straightforward experiments. The following protocol is proposed as a minimal viable experimental design:
+
+\subsection{In Vitro Keratinocyte Assay}
+
+Primary human keratinocytes or HaCaT cells should be exposed to UVB irradiation at doses sufficient to induce measurable cytokine production (200--400~mJ/cm$^{2}$). Following irradiation, cells should be treated with acetic acid at concentrations corresponding to diluted household vinegar (0.1--0.87~M). Supernatants should be collected at intervals (1, 4, 8, 24 hours) and assayed for TNF-$\alpha$, IL-6, IL-1$\beta$, and IL-8 by ELISA. Cell viability should be monitored to distinguish anti-inflammatory effects from cytotoxicity.
+
+\subsection{pH-Matched Controls}
+
+Critically, parallel experiments must be conducted using pH-matched controls with non-carboxylic acids. Hydrochloric acid and citric acid solutions adjusted to the same pH as the acetic acid treatment groups should be applied under identical conditions. If the hypothesis is correct, acetic acid should produce significantly greater attenuation of cytokine production than pH-matched controls, isolating the RNA-denaturing mechanism from nonspecific acid effects.
+
+\subsection{RNA Integrity Assessment}
+
+RNA should be extracted from treated and untreated UV-irradiated cells and analyzed by capillary electrophoresis or gel electrophoresis under denaturing conditions. If acetic acid is acting through RNA denaturation, treated samples should show greater degradation of RNA secondary structure compared to pH-matched controls. Specific attention should be paid to U1 RNA and other noncoding RNA species identified as DAMPs in the Bernard et al.\ (2012) study.
+
+\subsection{ZAK-Alpha Pathway Confirmation}
+
+To confirm that the effect operates through the RSR pathway, phosphorylation of p38 and JNK should be measured by Western blot in UVB-irradiated keratinocytes treated with acetic acid versus controls. Reduced phosphorylation in acetic acid-treated cells, relative to pH-matched controls, would support the hypothesis that acetic acid disrupts the RSR by denaturing the damaged mRNA that triggers ribosome collision and ZAK-alpha activation.
+
+\subsection{In Vivo Confirmation}
+
+Following positive in vitro results, a simple split-body clinical study should be conducted. UV-induced erythema on symmetric body sites in human volunteers should be treated with dilute vinegar on one side and pH-matched citric acid solution on the contralateral side. Erythema should be quantified by chromameter at intervals over 48 hours. Pain should be assessed by visual analog scale. This design controls for both placebo effects and pH, directly testing whether acetic acid's specific chemistry confers additional anti-inflammatory benefit.
+
+% ============================================================
+\section{Broader Implications}
+
+If validated, this mechanism has implications beyond sunburn treatment. Any inflammatory condition in which RNA damage or RNA-mediated DAMP signaling plays a role could potentially be modulated by topical acetic acid. This includes UV-aggravated inflammatory dermatoses such as lupus erythematosus, polymorphous light eruption, and photoallergic reactions. The mechanism also suggests a possible role for acetic acid in attenuating inflammation in other forms of radiation-induced tissue injury.
+
+More immediately, this hypothesis offers a molecular rationale for a remedy that is effectively free, universally accessible, and already in widespread informal use. Sunburn affects billions of people annually. Commercial after-sun products typically rely on aloe vera (a moisturizer with limited anti-inflammatory evidence), hydrocortisone (a corticosteroid with meaningful side effects on repeated use), or NSAIDs (which target downstream cyclooxygenase pathways rather than the initiating signal). If acetic acid acts at the level of the signal itself, it represents a fundamentally different, and potentially more effective, class of intervention.
+
+It is worth stating plainly: if this mechanism is correct, an effective treatment for one of the most common forms of acute human discomfort is already available in nearly every household on earth, at negligible cost. The purpose of this paper is to provide a testable framework so that this can be confirmed or refuted, and to encourage researchers with access to the necessary laboratory resources to do so.
+
+% ============================================================
+\section{Limitations and Caveats}
+
+This paper presents a hypothesis, not experimental validation. The proposed mechanism is consistent with the available evidence but has not been directly tested. Several important caveats should be noted.
+
+The concentration of acetic acid in household vinegar (approximately 0.87~M) is below the 2.0~M concentration at which Sumitomo et al.\ (2009) demonstrated robust RNA denaturation. Whether partial denaturation at lower concentrations is sufficient to meaningfully disrupt DAMP signaling is an empirical question. However, the topical application context differs meaningfully from the capillary electrophoresis context of the Sumitomo study: the acid is delivered directly to damaged tissue with a compromised barrier, potentially achieving locally effective concentrations.
+
+Acetic acid at concentrations sufficient to denature RNA may also damage viable cells, potentially exacerbating tissue injury. The therapeutic window, if one exists, must be empirically defined. Clinical reports suggest that dilute vinegar application to sunburned skin is generally well tolerated, but application to blistered or severely damaged skin is not recommended and could cause chemical burns.
+
+The anecdotal evidence for vinegar's efficacy in sunburn, while widespread and persistent across cultures, has not been subjected to rigorous controlled study. It is possible that the reported benefits are attributable to placebo effect, evaporative cooling, or other confounds. This paper does not claim that vinegar works; it proposes a specific mechanism by which it \textit{could} work, and provides a framework for testing that mechanism.
+
+% ============================================================
+\section{Conclusion}
+
+The discovery that RNA damage (not DNA damage) drives the acute sunburn inflammatory response represents a paradigm shift in our understanding of UV-induced tissue injury. This paper proposes that vinegar's long-observed efficacy as a sunburn remedy may be explained by acetic acid's independently documented capacity to denature RNA, thereby disrupting the damaged RNA molecules that serve as both intracellular triggers and extracellular danger signals in the sunburn inflammatory cascade.
+
+The hypothesis is testable, the experiments are straightforward, and the implications are significant. Should validation confirm the proposed mechanism, it would not only explain a centuries-old folk remedy but would also identify a novel point of intervention in RNA-mediated inflammatory signaling with potential applications beyond dermatology.
+
+In the meantime, vinegar remains inexpensive, widely available, and, when properly diluted, safe for topical use on mild sunburn. Sometimes the simplest interventions are the ones we overlook because we lack the framework to understand them. Now we may have that framework.
+
+% ============================================================
+\section*{Conflicts of Interest}
+
+The author has no financial conflicts of interest to declare and no affiliation with any vinegar manufacturer. This work was not funded by any grant or institution.
+
+% ============================================================
+\section*{References}
+
+\begingroup
+\small
+\renewcommand{\url}[1]{\href{#1}{\nolinkurl{#1}}}
+\begin{enumerate}
+
+\item Vind AC, Wu Z, Firdaus MJ, et al. The ribotoxic stress response drives acute inflammation, cell death, and epidermal thickening in UV-irradiated skin in vivo. \textit{Molecular Cell}. 2024;84(24):4774--4789.e9. doi:\href{https://doi.org/10.1016/j.molcel.2024.10.044}{\nolinkurl{10.1016/j.molcel.2024.10.044}}
+
+\item Bernard JJ, Cowing-Zitron C, Nakatsuji T, et al. Ultraviolet radiation damages self noncoding RNA and is detected by TLR3. \textit{Nature Medicine}. 2012;18(8):1286--1290. doi:\href{https://doi.org/10.1038/nm.2861}{\nolinkurl{10.1038/nm.2861}}
+
+\item Sumitomo K, Yamaguchi Y, Yoshida S. Acetic acid denaturing for RNA capillary polymer electrophoresis. \textit{Electrophoresis}. 2009;30(10):1835--1841. doi:\href{https://doi.org/10.1002/elps.200800457}{\nolinkurl{10.1002/elps.200800457}}
+
+\item Elhage KG, St.\ Surin-Lord S, Grunseich K, et al. Acetic acid and the skin: a review of vinegar in dermatology. \textit{Int.\ J.\ Dermatol.} 2022;61(7):804--811. doi:\href{https://doi.org/10.1111/ijd.15804}{\nolinkurl{10.1111/ijd.15804}}
+
+\item Ahmad I, Simanyi E, Engasser P, et al. Toll-like receptor-4 deficiency enhances repair of UVR-induced cutaneous DNA damage by nucleotide excision repair mechanism. \textit{J.\ Invest.\ Dermatol.} 2014;134(6):1710--1717. doi:\href{https://doi.org/10.1038/jid.2013.530}{\nolinkurl{10.1038/jid.2013.530}}
+
+\item Gehrke N, Mertens C, Zillinger T, et al. Oxidative damage of DNA confers resistance to cytosolic nuclease TREX1 degradation and potentiates STING-dependent immune sensing. \textit{Immunity}. 2013;39(3):482--495. doi:\href{https://doi.org/10.1016/j.immuni.2013.08.004}{\nolinkurl{10.1016/j.immuni.2013.08.004}}
+
+\item Li Z, Dou X, Ni Y, Sumitomo K, Yamaguchi Y. Acetic acid denaturing pulsed field capillary electrophoresis for RNA separation. \textit{Electrophoresis}. 2010;31(21):3531--3536. doi:\href{https://doi.org/10.1002/elps.201000175}{\nolinkurl{10.1002/elps.201000175}}
+
+\item Borkar AN, Rout MK, Hosur RV. Denaturation of HIV-1 protease (PR) monomer by acetic acid: mechanistic and trajectory insights from molecular dynamics simulations and NMR. \textit{Proteins}. 2012;80(6):1413--1424. doi:\href{https://doi.org/10.1002/prot.24038}{\nolinkurl{10.1002/prot.24038}}
+
+\item Borkar AN, Rout MK, Hosur RV. Visualization of early events in acetic acid denaturation of HIV-1 protease: a molecular dynamics study. \textit{PLoS One}. 2011;6(6):e19830. doi:\href{https://doi.org/10.1371/journal.pone.0019830}{\nolinkurl{10.1371/journal.pone.0019830}}
+
+\item Weeks KM, Mauger DM. Exploring RNA structural codes with SHAPE chemistry. \textit{Acc.\ Chem.\ Res.} 2011;44(12):1280--1291. doi:\href{https://doi.org/10.1021/ar200051h}{\nolinkurl{10.1021/ar200051h}}
+
+\end{enumerate}
+\endgroup
+
+\vspace{1.5em}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.3em}
+
+\noindent{\small\itshape\color{gray} This preprint is released under CC BY 4.0. The author encourages reproduction, testing, and citation without restriction.}
+
+\end{document}
